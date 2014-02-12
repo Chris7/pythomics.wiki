@@ -1,3 +1,5 @@
+This is one example of how to get the GFFObjects corresponding to a transcript in cufflinks.
+
 ```python
 import pythomics.genomics.parsers as gp
 

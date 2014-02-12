@@ -4,7 +4,7 @@ Example usage:
 
 This is a simple usage where the header of the matching protein sequences will be appended to each row.
 
-`python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv`
+>python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv
 
 Our reference file appears as so, however:
 
@@ -21,11 +21,11 @@ Our reference file appears as so, however:
 
 Which is a lot to add to our file. We can optionally add a regex argument to only capture pieces of information we want. Suppose we just want the protein_id:
 
-`python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv --regex protein_id:([^\s]+)`
+>python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv --regex protein_id:([^\s]+)
 
 Or we want the first identifier after the > and the protein id:
 
-`python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv --regex ^([^\s]+).+?protein_id:([^\s]+)`
+>python proteinInference -f /home/chris/ref/celegans/c_elegans.PRJNA13758.WS239.protein.fa -t /home/chris/Celegans_wt_peptides.csv --regex ^([^\s]+).+?protein_id:([^\s]+)
 
 This will output entries such as:
 

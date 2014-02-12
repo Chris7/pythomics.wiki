@@ -17,6 +17,7 @@ Our reference file appears as so, however:
 > KFKSNQICIVRENNKFREGTRRRRKNSGESEDLKIHENFTEKRRPIRSCKQNISFYEMDG
 > DIEEFEVFFDTPTKSKKVLLDIYSAKKMPKIEVEDSLVNKFHSKRPSRACRVLGSMEEVP
 > FDVEIGY
+>
 > \>2RSSE.1	CE32785	WBGene00007064	status:Partially_confirmed	UniProt:A4F337	protein_id:CCD61138.1
 
 Which is a lot to add to our file. We can optionally add a regex argument to only capture pieces of information we want. Suppose we just want the protein_id:

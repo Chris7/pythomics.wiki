@@ -8,7 +8,7 @@ This is a simple usage where the header of the matching protein sequences will b
 
 Our reference file appears as so, however:
 
-> >2L52.1	CE32090	WBGene00007063	Zinc finger, C2H2 type	status:Partially_confirmed	UniProt:A4F336	protein_id:CCD61130.1
+> \>2L52.1	CE32090	WBGene00007063	Zinc finger, C2H2 type	status:Partially_confirmed	UniProt:A4F336	protein_id:CCD61130.1
 > MSMVRNVSNQSEKLEILSCKWVGCLKSTEVFKTVEKLLDHVTADHIPEVIVNDDGSEEVV
 > CQWDCCEMGASRGNLQKKKEWMENHFKTRHVRKAKIFKCLIEDCPVVKSSSQEIETHLRI
 > SHPINPKKERLKEFKSSTDHIEPTQANRVWTIVNGEVQWKTPPRVKKKTVIYYDDGPRYV
@@ -17,7 +17,7 @@ Our reference file appears as so, however:
 > KFKSNQICIVRENNKFREGTRRRRKNSGESEDLKIHENFTEKRRPIRSCKQNISFYEMDG
 > DIEEFEVFFDTPTKSKKVLLDIYSAKKMPKIEVEDSLVNKFHSKRPSRACRVLGSMEEVP
 > FDVEIGY
-> >2RSSE.1	CE32785	WBGene00007064	status:Partially_confirmed	UniProt:A4F337	protein_id:CCD61138.1
+> \>2RSSE.1	CE32785	WBGene00007064	status:Partially_confirmed	UniProt:A4F337	protein_id:CCD61138.1
 
 Which is a lot to add to our file. We can optionally add a regex argument to only capture pieces of information we want. Suppose we just want the protein_id:
 

@@ -6,6 +6,8 @@ Here is an example of using a GFF file from cufflinks. You need to provide a fas
 
 This will output a fasta file that is derived from the cufflinks file.
 
+### Creating a fasta file with the sequences derived from a GFF File and including variants
+
 We may also want to customize this with variants specific to this sample, called by a vcf file. We can do that with this:
 
 >python incorproateGFF -f /home/chris/ref/human/hg19.fa --gff /home/chris/transcripts_subset.gtf --cufflinks --vcf /home/chris/incorporate_gff_test_vcf.vcf --append-chromosome --individual 3 --dels --ins --splice-partial --heterozygous

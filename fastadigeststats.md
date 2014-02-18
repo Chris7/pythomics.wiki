@@ -24,7 +24,8 @@ which outputs:
 > processing trypsin<br>
 > 522520 total peptides after digesting with trypsin<br>
 > processing lysc<br>
-> 530439 total peptides after digesting with lysc68759 proteins found out of 68835 total proteins in database.<br>
+> 530439 total peptides after digesting with lysc<br>
+> 68759 proteins found out of 68835 total proteins in database.<br>
 > 25106 of these detectable proteins may be uniquely identified.<br>
 > average coverage is 0.6308 over entire proteome<br>
 > average coverage is 0.6300 over detected proteins<br>

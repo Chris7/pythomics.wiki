@@ -5,6 +5,7 @@ Welcome to the pythomics wiki!
 * [[Inferencing protein ID from peptides|proteinInference]]
 * [[Integrate variants in a VCF file into a fasta file|incorporateVCF]]
 * [[Digest a fasta file with a given enzyme|fastadigest]]
+* [[Checking the proteome coverage of a given digestion|fastadigeststats]]
 * [[Create a fasta file from a GFF file|incorporateGFF]]
 * [[Create a fasta file from a GFF file with variants incorporated from a VCF file|incorporateGFF]]
 

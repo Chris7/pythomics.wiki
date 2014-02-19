@@ -22,6 +22,8 @@ import pythomics.proteomics.digest as digest
 
 enzyme = digest.Enzyme(pattern='[R]|[X]')
 print enzyme.cleave('PEPTIDESALLLLLKRAAAAAAAA')
+enzyme = Enzyme(pattern='[KR]|{P},[X]|[D]')
+print enzyme.cleave('PEPTIDESALLLLLKRAAAAAAAA')
 ```
 
 which would be a digest with Arg-C.

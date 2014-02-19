@@ -9,6 +9,10 @@ import pythomics.proteomics.digest as digest
 
 enzyme = digest.Enzyme(enzyme='trypsin')
 print enzyme.cleave('PEPTIDESALLLLLKRAAAAAAAA')
+```
+
+
+
 
 However, for enzymes which are not specified, we can provide the pattern (as defined by the X!Tandem rules)
 
@@ -18,6 +22,7 @@ import pythomics.proteomics.digest as digest
 
 enzyme = digest.Enzyme(pattern='[R]|[X]')
 print enzyme.cleave('PEPTIDESALLLLLKRAAAAAAAA')
+```
 
 which would be a digest with Arg-C.
 

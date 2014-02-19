@@ -8,6 +8,9 @@ Which will perform protein inference, and calculate normalized iBAQ values for e
 
 The sample output for this is:
 
-| Peptide | PSMS | Total Precursor Area | Proteins | Normalized Precursor Intensity | iBAQ |
-| Peptide | PSMS | Total Precursor Area | Proteins | Normalized Precursor Intensity | iBAQ |
-| Peptide | PSMS | Total Precursor Area | Proteins | Normalized Precursor Intensity | iBAQ |
+| Peptide        | PSMS           | Total Precursor Area  | Proteins | Normalized Precursor Intensity | iBAQ |
+|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
+| IEVIEIMTDR | 7 | 4191515000.0 | NP_001011724.1;NP_001011725.1... | 0.000242027... | 0.00001613517369528359018525027167;0.00001613517369528359018525027167;... |
+
+
+This means the proteins NP_... contain the peptide IEVIEIMTDR, and for the iBAQ value, each protein identified is reported. The Protein and iBAQ values are pairwise, meaning they are ordered the same in each column.

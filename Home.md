@@ -13,3 +13,4 @@ Welcome to the pythomics wiki!
 ## Programatic Usage Examples:
 
 * [[Fetching transcripts from a Cufflinks GTF File|fetch_cufflinks_transcripts]]
+* [[Digesting proteins with custom proteases|custom digests]]

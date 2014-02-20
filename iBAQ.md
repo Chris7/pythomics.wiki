@@ -20,3 +20,5 @@ And also a file at the protein level (it groups based on your header or regex, i
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
 | NP_001104026.1 | VANPSGNLTETYVQDR(2) | 4766000 | 0.0017511914... | 0.000125085105638... |
 
+This list can be reduced to only proteins containing unique peptides through the --unique flag.
+

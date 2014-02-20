@@ -14,7 +14,7 @@ The sample output for this is:
 
 This means the proteins NP_... contain the peptide IEVIEIMTDR, and for the iBAQ value, each protein identified is reported. The Protein and iBAQ values are pairwise, meaning they are ordered the same in each column.
 
-And also a file at the protein level (it groups based on your header or regex, ie. for the above, 001011724.1 would be an individual grouping)
+And also a file at the protein level (it groups based on your header or regex, ie. for the above, NP_001011724.1 would be an individual grouping)
 
 | Protein        | Peptides           | Total Precursor Area  | Normalized Precursor Intensity | iBAQ |
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|

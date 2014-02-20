@@ -12,5 +12,11 @@ The sample output for this is:
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
 | IEVIEIMTDR | 7 | 4191515000.0 | NP_001011724.1;NP_001011725.1... | 0.000242027... | 0.00001613517369528359018525027167;0.00001613517369528359018525027167;... |
 
-
 This means the proteins NP_... contain the peptide IEVIEIMTDR, and for the iBAQ value, each protein identified is reported. The Protein and iBAQ values are pairwise, meaning they are ordered the same in each column.
+
+And also a file at the protein level (it groups based on your header or regex, ie. for the above, 001011724.1 would be an individual grouping)
+
+| Protein        | Peptides           | Total Precursor Area  | Normalized Precursor Intensity | iBAQ |
+|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
+| NP_001104026.1 | VANPSGNLTETYVQDR(2) | 4766000 | 0.0017511914... | 0.000125085105638... |
+

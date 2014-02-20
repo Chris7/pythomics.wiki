@@ -44,6 +44,6 @@ Now suppose we want to group by something like gene. We have a fasta file which 
 
 We can group based on gene by:
 
->python pythomics/scripts/proteinInference.py -f /home/chris/ref/Protein/RefSeq62/Human_Refseq52_with_genes.fasta -t /home/chris/01BR1_PAGE_IOB_peptides_subset.csv -d , --regex \\$\(.+?\)\\$ --protein_out /home/chris/01BR1_PAGE_IOB_protein_subset2.csv --peptide_out /home/chris/Individualome/Proteomics/01BR1_PAGE_IOB_peptides_out2.csv --unique --ibaq
+>python pythomics/scripts/proteinInference.py -f /home/chris/ref/Protein/RefSeq62/Human_Refseq52_with_genes.fasta -t /home/chris/01BR1_PAGE_IOB_peptides_subset.csv -d , --regex \\\\$\\(.+?\\)\\\\$ --protein_out /home/chris/01BR1_PAGE_IOB_protein_subset2.csv --peptide_out /home/chris/Individualome/Proteomics/01BR1_PAGE_IOB_peptides_out2.csv --unique --ibaq
 
 This will calculate the ibaq values at the gene level.

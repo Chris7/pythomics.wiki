@@ -34,6 +34,11 @@ This will output entries such as:
 
 Where C01G61.A is our identifier after the >, and CAA84633.1 is our protein_id. And C01G6.1b CAA84642.1 corresponds to another protein in the reference that also matches.
 
+By default the program assumes the first row is your peptide sequence. If this is not true you can either pass the index of the column, or if you have headers its name to the -c argument:
+
+>python proteinInference.py -c Peptide ...
+
+
 Now suppose we want to group by something like gene. We have a fasta file which looks as so:
 
 > >gi|31791016|ref|NP_853648.1| NP_853648.1$KRTAP21-2$keratin-associated protein 21-2 [Homo sapiens]<br>
